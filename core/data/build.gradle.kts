@@ -14,6 +14,7 @@ dependencies {
     implementation(latexlibs.hilt.android)
     implementation(latexlibs.kotlinx.coroutines.android)
     implementation(latexlibs.kotlinx.coroutines.play.services)
+    implementation(latexlibs.google.mlkit.text.recognition)
     implementation(latexlibs.hilt.compiler)
     ksp(latexlibs.hilt.compiler)
 

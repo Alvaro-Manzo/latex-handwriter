@@ -23,6 +23,7 @@ dependencies {
     implementation(latexlibs.androidx.compose.material3)
     implementation(latexlibs.androidx.compose.foundation)
     implementation(latexlibs.androidx.lifecycle.runtime.compose)
+    implementation(latexlibs.androidx.lifecycle.runtime.ktx)
     implementation(latexlibs.androidx.lifecycle.viewmodel.compose)
     implementation(latexlibs.androidx.lifecycle.viewmodel.ktx)
     implementation(latexlibs.androidx.hilt.lifecycle.viewmodel.compose)
